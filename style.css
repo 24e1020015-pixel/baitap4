@@ -1,0 +1,113 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #fff;
+  color: #333;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo img {
+  height: 50px;
+}
+
+.main-nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: bold;
+  color: #000;
+}
+
+.main-nav a:hover {
+  color: #f68026;
+}
+
+.search-box input {
+  padding: 5px 10px;
+  border: 1px solid #ddd;
+}
+
+/* Sub menu */
+.sub-menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f68026;
+  padding: 10px 30px;
+}
+
+.sub-menu .links a {
+  margin-right: 15px;
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.sub-menu .links a:hover {
+  text-decoration: underline;
+}
+
+.sub-menu .socials img {
+  height: 24px;
+  margin-left: 10px;
+}
+
+/* Banner */
+.banner img {
+  width: 100%;
+  display: block;
+}
+
+/* Content */
+.content-section {
+  padding: 30px;
+}
+
+.content-section h2 {
+  margin-bottom: 20px;
+  color: #f68026;
+}
+
+.posts {
+  display: flex;
+  gap: 20px;
+}
+
+.posts article {
+  flex: 1;
+  text-align: center;
+}
+
+.posts img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+.posts h3 {
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+/* Footer */
+footer {
+  background: #333;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
